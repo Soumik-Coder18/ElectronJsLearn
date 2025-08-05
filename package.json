@@ -1,0 +1,23 @@
+{
+  "name": "electronjslearn",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Soumik-Coder18/ElectronJsLearn#readme",
+  "bugs": {
+    "url": "https://github.com/Soumik-Coder18/ElectronJsLearn/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soumik-Coder18/ElectronJsLearn.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^37.2.5"
+  }
+}
